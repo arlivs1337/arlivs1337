@@ -1,16 +1,15 @@
-## Hi there 👋
+# Independent Research & Engineering
 
-<!--
-**arlivs1337/arlivs1337** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building at the intersection of machine intelligence, scientific discovery and human–AI interaction.
 
-Here are some ideas to get you started:
+## Current work
+- Training language models from scratch and exploring compute-efficient architectures.
+- Developing agentic systems and new ways to interact with intelligence.
+- Exploring physical and spatial interfaces for AI beyond the screen.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research & results
+This profile is a curated record of experiments, working prototypes, research notes and selected releases.
+
+I distinguish measured results from hypotheses and work in progress. Some projects remain private until they are ready to be shared.
+
+**Apeiron Labs** — independent research initiative.
