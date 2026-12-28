@@ -16,7 +16,7 @@ Sometimes it's research. Sometimes it's engineering. Sometimes it's an absolutel
 
 This GitHub is a collection of selected experiments, results, tools and things that survived contact with reality. Not everything I work on is public.
 
-Currently building **Apeiron Labs**, an independent research and engineering initiative.
+Currently building **[Data Deleted] Labs**, an independent research and engineering initiative.
 
 Curiosity is the starting point. Reality is the test.
 
